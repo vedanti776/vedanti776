@@ -1,16 +1,39 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Vedanti</h1>
 
-<!--
-**vedanti776/vedanti776** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Aspiring Data Analyst | Turning Data into Insights</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+- 🎯 Aspiring Data Analyst
+- 📊 Interested in Data Analytics and Visualization
+- 🌱 Currently learning Power BI and Python tableau
+- 💡 Practicing SQL and Advanced Excel
+- 🚀 Building practical data analytics projects
+
+### 🛠️ Skills & Tools
+
+- Advanced Excel
+- MySQL / SQL
+- Power BI
+- Python (Learning)
+- Tableau
+
+### 📂 Projects
+
+- Banking System Analysis – SQL
+- Revenue and Sales Analysis – Power BI
+- Excel Dashboard Projects
+
+### 🎯 Current Goals
+
+- Improve Power BI skills
+- Learn Python for Data Analysis
+- Build industry-level portfolio projects
+
+---
+
+### 🤝 Connect With Me
+
+Thanks for visiting my GitHub Profile!
